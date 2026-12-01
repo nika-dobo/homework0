@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+* {
+  font-weight: 500;
+  font-family: serif;
+}
+
+p,
+button {
+  font-family: sans-serif;
+  font-weight: 400;
+}
